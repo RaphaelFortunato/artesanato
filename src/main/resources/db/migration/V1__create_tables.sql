@@ -1,0 +1,6 @@
+CREATE TABLE tb_produto (
+    id SERIAL PRIMARY KEY,
+    nome VARCHAR(255) NOT NULL,
+    preco DECIMAL(10, 2) NOT NULL,
+    criado_em TIMESTAMP NOT NULL DEFAULT NOW()
+);
